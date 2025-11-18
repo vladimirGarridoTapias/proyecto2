@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+    <link rel="stylesheet" href="css\style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" href="image/favicon.ico" type="image/x-icon">
+    <title>LAS AMAPOLAS</title> <!--favicon-->
+</head>
+<body>
+
+<!--barra de navegacion--->
+ 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<script src="js//index.js"></script>
+
+<header>
+
+
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+          <img src="image/atomo.png" class="imglogo" alt="">
+
+    <a class="navbar-brand fw-bold text-uppercase text-black fs-4" href="#">Las Amapolas</a>
+
+    <img src="image/atomo.png" class="imglogo" alt="">
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="" href="index.html">Inicio</a>
+        </li>
+
+        <a class="nav-link" href="mision.html">Mision y vision</a>
+        <li class="nav-item"></li>
+
+        <a class="nav-link" href="productos.html">Productos</a>
+        <li class="nav-item"></li>
+
+        <a class="nav-link" href="https://www.instagram.com/las.2.amapolas?utm_source=qr&igsh=OGQxc3ltODZobGlo">Instagram</a>
+        
+        <a class="nav-link" href="acercade.html">Acerca de</a>
+
+        <li class="nav-item" id="nav-login">
+    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Inicia Sesión</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#registerModal">Registrarse</a>
+  </li>
+
+
+      </ul>
+      
+    </div>
+  </div>
+</nav> 
+
+<div class="row g-4">
+
+
+  <div class="container my-4">
+  <div class="row g-4">
+
+
+    <!-- Colgante -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/colgante.jpg" class="card-img-top" alt="Colgante">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Colgante</h5>
+          <p class="card-text flex-grow-1">Colgante decorativo jugando con el tejido del macrame, con simbologia indigena o personalizado al gusto.</p>
+          <p class="fw-bold text-success precio">35000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- piedritas -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/piedritas.jpg" class="card-img-top" alt="Piedritas">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Piedritas de la preocupacion</h5>
+          <p class="card-text flex-grow-1">Hechos en papel con una sensacion texturizada y rustica.</p>
+          <p class="fw-bold text-success precio">8000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dragon -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/763d59813f294c4fe6f3ccbfc022af19.jpg" class="card-img-top" alt="Dragon">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Dragon</h5>
+          <p class="card-text flex-grow-1">Imponente y tierno dragon hecho con papel periodico.</p>
+          <p class="fw-bold text-success precio">90000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Colibri -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/833cce84e10ba8078bf8888ac87ba841.jpg" class="card-img-top" alt="Colibri">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Colibri</h5>
+          <p class="card-text flex-grow-1">Colibri hecho con papel mache, papel regalo y una base en alambre.</p>
+          <p class="fw-bold text-success precio">30000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Zorro -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/a410baf1e7bd98a4428e18fde39e9cdb.jpg" class="card-img-top" alt="Zorro">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Zorro</h5>
+          <p class="card-text flex-grow-1">Hecho en papel, cinta de enmascarar y pintura.</p>
+          <p class="fw-bold text-success precio">90000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Combo animalista -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/animales.jpg" class="card-img-top" alt="Combo animalista">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Colgante animalista</h5>
+          <p class="card-text flex-grow-1">Combo de tres animalitos totalmente reciclables para decorar interiores.</p>
+          <p class="fw-bold text-success precio">120000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Muñeca Sentada -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/Arcilla De Papel.jpg" class="card-img-top" alt="Muñeca Sentada">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Muñeca Artesanal</h5>
+          <p class="card-text flex-grow-1">Muñeca que refleja la importancia del reciclaje y también un ambiente natural y elegante para decorar tu hogar.</p>
+          <p class="fw-bold text-success precio">90000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sol Ancestral -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/b84bd53e9d097a28bdffe0ee061e1734.jpg" class="card-img-top" alt="Sol Ancestral">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Sol Ancestral</h5>
+          <p class="card-text flex-grow-1">Base para espejo hecho con papel mache con detalles en estuco y pintura para un entorno tranquilo.</p>
+          <p class="fw-bold text-success precio">62000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Caballito de mar -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/caballitos.jpg" class="card-img-top" alt="Caballito de mar">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Caballito de mar</h5>
+          <p class="card-text flex-grow-1">Caballito de mar con accesorios para la cuna de tu bebé, amigable y hecho con amor.</p>
+          <p class="fw-bold text-success precio">80000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Jarron -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/emedemujer.webp" class="card-img-top" alt="Jarron">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Jarron</h5>
+          <p class="card-text flex-grow-1">Hecho con porcelana y papel mache, perfecto para tus plantas o decoración de interiores.</p>
+          <p class="fw-bold text-success precio">22000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pato -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="image/pato.jpg" class="card-img-top" alt="Pato Realista">
+        <div class="card-body text-center d-flex flex-column">
+          <h5 class="card-title">Pato Realista</h5>
+          <p class="card-text flex-grow-1">Hecho con papel mache, perfecto para decorar tu hogar.</p>
+          <p class="fw-bold text-success precio">90000</p>
+          <button class="btn btn-primary mt-auto add-to-cart">
+            <i class="bi bi-cart-plus"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+</div>
+
+
+  </div>
+  </header>
+    
+     <div class="background">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span>
+    </div>
+
+
+    <!-- Carrito -->
+  <section id="carrito" class="container mt-5 mb-5">
+    <h2 class="text-center text-primary fw-bold mb-4">🛒 Carrito</h2>
+    <ul id="lista-carrito" class="list-group mb-3">
+      <li class="list-group-item text-center text-muted">Tu carrito está vacío.</li>
+    </ul>
+    <div class="d-flex justify-content-between">
+      <h4>Total: <span id="total" class="fw-bold text-success">$0</span></h4>
+      <button id="btn-finalizar" class="btn btn-primary btn-lg"><i class="bi bi-credit-card"></i> Finalizar Pedido</button>
+    </div>
+  </section>
+
+  <!-- Modal Login -->
+  <div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Iniciar Sesión</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="loginForm">
+            <div class="mb-3">
+              <label for="loginCorreo" class="form-label">Correo</label>
+              <input type="email" class="form-control" id="loginCorreo" required>
+            </div>
+            <div class="mb-3">
+              <label for="loginClave" class="form-label">Contraseña</label>
+              <input type="password" class="form-control" id="loginClave" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Ingresar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Registro -->
+  <div class="modal fade" id="registerModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title">Registrarse</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="registerForm">
+            <input type="text" class="form-control mb-2" id="nombre" placeholder="Nombre completo" required>
+            <input type="email" class="form-control mb-2" id="correoRegistro" placeholder="Correo" required>
+            <input type="password" class="form-control mb-2" id="claveRegistro" placeholder="Contraseña" required>
+            <input type="password" class="form-control mb-3" id="confirmarClave" placeholder="Confirmar contraseña" required>
+            <button type="submit" class="btn btn-success w-100">Registrar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+  let loggedUser = JSON.parse(sessionStorage.getItem('sessionUser')) || null;
+  const listaCarrito = document.getElementById('lista-carrito');
+  const totalSpan = document.getElementById('total');
+  let total = 0;
+
+  function actualizarNavbar() {
+    const navLogin = document.getElementById('nav-login');
+    if (loggedUser) {
+      navLogin.innerHTML = `
+        <div class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">👋 Hola, ${loggedUser.nombre}</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#" id="cerrarSesion">Cerrar sesión</a></li>
+          </ul>
+        </div>`;
+      document.getElementById('cerrarSesion').addEventListener('click', () => {
+        sessionStorage.removeItem('sessionUser');
+        loggedUser = null;
+        location.reload();
+      });
+    }
+  }
+
+  actualizarNavbar();
+
+  // Registro
+  document.getElementById('registerForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const nombre = document.getElementById('nombre').value.trim();
+    const correo = document.getElementById('correoRegistro').value.trim();
+    const clave = document.getElementById('claveRegistro').value;
+    const confirmar = document.getElementById('confirmarClave').value;
+
+    if (clave !== confirmar) return alert('Las contraseñas no coinciden.');
+
+    const usuarios = JSON.parse(localStorage.getItem('usuarios') || '[]');
+    if (usuarios.some(u => u.correo === correo)) return alert('Ya existe un usuario con ese correo.');
+
+    usuarios.push({ nombre, correo, clave });
+    localStorage.setItem('usuarios', JSON.stringify(usuarios));
+    alert('Registro exitoso. Ahora inicia sesión.');
+    const regModal = bootstrap.Modal.getInstance(document.getElementById('registerModal'));
+    regModal.hide();
+    new bootstrap.Modal(document.getElementById('loginModal')).show();
+  });
+
+  // Login
+  document.getElementById('loginForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const correo = document.getElementById('loginCorreo').value.trim();
+    const clave = document.getElementById('loginClave').value;
+    const usuarios = JSON.parse(localStorage.getItem('usuarios') || '[]');
+    const user = usuarios.find(u => u.correo === correo && u.clave === clave);
+    if (!user) return alert('Correo o contraseña incorrectos.');
+
+    sessionStorage.setItem('sessionUser', JSON.stringify(user));
+    loggedUser = user;
+    alert(`Bienvenido, ${user.nombre}`);
+    const loginModal = bootstrap.Modal.getInstance(document.getElementById('loginModal'));
+    loginModal.hide();
+    actualizarNavbar();
+  });
+
+  // Carrito
+  document.querySelectorAll('.add-to-cart').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (!loggedUser) {
+        alert('Por favor, inicia sesión para agregar al carrito.');
+        new bootstrap.Modal(document.getElementById('loginModal')).show();
+        return;
+      }
+
+      const card = btn.closest('.card');
+      const nombre = card.querySelector('.card-title').textContent;
+      const precio = parseInt(card.querySelector('.precio').textContent);
+      const imagen = card.querySelector('img').src;
+
+      if (listaCarrito.children[0] && listaCarrito.children[0].classList.contains('text-muted')) {
+        listaCarrito.innerHTML = '';
+      }
+
+      const li = document.createElement('li');
+      li.className = 'list-group-item d-flex justify-content-between align-items-center';
+      li.innerHTML = `
+        <div class="d-flex align-items-center">
+          <img src="${imagen}" width="50" class="rounded me-3">
+          <div><strong>${nombre}</strong><br><span class="text-success">$${precio.toLocaleString()}</span></div>
+        </div>
+        <button class="btn btn-danger btn-sm eliminar"><i class="bi bi-trash"></i></button>
+      `;
+      listaCarrito.appendChild(li);
+      total += precio;
+      totalSpan.textContent = '$' + total.toLocaleString();
+
+      li.querySelector('.eliminar').addEventListener('click', () => {
+        li.remove();
+        total -= precio;
+        totalSpan.textContent = '$' + total.toLocaleString();
+        if (!listaCarrito.children.length) {
+          listaCarrito.innerHTML = '<li class="list-group-item text-center text-muted">Tu carrito está vacío.</li>';
+          total = 0;
+          totalSpan.textContent = '$0';
+        }
+      });
+    });
+  });
+
+  
+
+  // Finalizar pedido
+  document.getElementById('btn-finalizar').addEventListener('click', () => {
+    if (!loggedUser) {
+      alert('Inicia sesión para finalizar el pedido.');
+      new bootstrap.Modal(document.getElementById('loginModal')).show();
+      return;
+    }
+    if (listaCarrito.children[0].classList.contains('text-muted')) {
+      alert('Tu carrito está vacío.');
+      return;
+    }
+    alert(`✅ Pedido finalizado correctamente. ¡Gracias por tu compra, ${loggedUser.nombre}!`);
+  });
+  </script>
+
+
+
+    <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-2 fixed-bottom">
+    © 2025 LAS AMAPOLAS - Todos los derechos reservados
+  </footer> 
+     
+</body>
+</html>
